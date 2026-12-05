@@ -6,6 +6,7 @@ export interface HistoryEntry {
   result: string;
   numericResult: number;
   timestamp: number;
+  mode?: string;
 }
 
 export interface CalculatorState {

@@ -1,6 +1,6 @@
 {
   "name": "SkyCalc",
-  "description": "A precision dark-mode arithmetic calculator with a sky blue theme, keyboard support, and calculation tape.",
+  "description": "An advanced dark-mode scientific, graphing, programmer, matrix, and AI-powered mathematical workbench with a sky blue theme.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

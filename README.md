@@ -1,6 +1,6 @@
 # SkyCalc
 
-A dark-mode arithmetic calculator with a sky blue theme, keyboard support, and a persistent calculation tape.
+An advanced dark-mode scientific, graphing, programmer, unit converter, matrix/statistics, and AI-powered mathematical workbench with mobile PWA installation support.
 
 ## Development
 
@@ -9,28 +9,35 @@ npm install
 npm run dev
 ```
 
-## Static Build
+## Production Build
 
 ```bash
 npm run build
 ```
 
-The production static site is generated in the `dist/` directory with relative asset paths (`base: './'`).
+The production build is generated in `dist/` with PWA service worker (`sw.js`), Web App Manifest (`manifest.webmanifest`), and relative asset paths (`base: './'`).
+
+## Deploying to Cloudflare
+
+SkyCalc supports both **Cloudflare Workers (with Static Assets)** and **Cloudflare Pages** (with Pages Functions under `/functions/api/*`) for full frontend + Equation AI hosting.
+
+### Option A: Cloudflare Workers (Recommended — `wrangler.jsonc`)
+
+1. Push the repository to GitHub or connect directly with Wrangler:
+   - **Build command**: `npm run build`
+   - **Deploy command**: `npx wrangler deploy`
+2. Add your Gemini API key secret in Cloudflare:
+   ```bash
+   npx wrangler secret put GEMINI_API_KEY
+   ```
+   Or in the Cloudflare Dashboard under **Workers & Pages → skycalc → Settings → Variables and Secrets**.
+
+### Option B: Cloudflare Pages
+
+1. Connect the repository in **Workers & Pages → Create → Pages → Connect to Git**.
+2. Set **Build command** to `npm run build` and **Build output directory** to `dist`.
+3. Add `GEMINI_API_KEY` under **Settings → Environment variables** (Production & Preview) so `/functions/api/ai/*` routes power **Equation AI**.
 
 ## Deploying to GitHub Pages
 
-Do **not** point GitHub Pages at the unbuilt repository root (`/` on `main`), because the root `index.html` references `/src/main.tsx` which browsers cannot execute directly and will show a blank white page.
-
-### Option 1: Automatic via GitHub Actions (Recommended)
-
-This repository includes `.github/workflows/deploy.yml`.
-
-1. Push the project to GitHub (`main` or `master` branch).
-2. Open your repository **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. The workflow automatically runs `npm run build` and deploys `dist/` to GitHub Pages.
-
-### Option 2: Manual Static Upload / Netlify / Vercel
-
-- **Netlify / Vercel**: Connect the repository with build command `npm run build` and output directory `dist`.
-- **Manual upload**: Run `npm run build` locally and deploy the contents of the `dist/` folder.
+This repository includes `.github/workflows/deploy.yml`, which automatically builds `dist/` and deploys static calculator, graphing, programmer, converter, and matrix features to GitHub Pages.
