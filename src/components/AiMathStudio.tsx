@@ -90,7 +90,7 @@ export function AiMathStudio({
         const contentType = resp.headers.get('content-type') || '';
         if (!contentType.includes('application/json')) {
           throw new Error(
-            'AI backend endpoint is unavailable in this environment. Run via the SkyCalc Node server with GEMINI_API_KEY configured.'
+            'AI backend endpoint is unavailable in this environment. Run via the GroovyCore Node server with GEMINI_API_KEY configured.'
           );
         }
 

@@ -314,7 +314,7 @@ export default function App() {
             </div>
             <div>
               <h1 className="text-base font-semibold tracking-tight text-slate-100 leading-tight">
-                SkyCalc
+                GroovyCore
               </h1>
               <p className="text-[11px] font-mono text-slate-400 hidden sm:block">
                 Scientific · Graphing · Programmer · Matrix · AI Equation
@@ -585,7 +585,7 @@ export default function App() {
 
       {/* Quiet Footer */}
       <footer className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 pb-5 pt-1 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-        <span>SkyCalc Mathematical Workbench</span>
+        <span>GroovyCore Mathematical Workbench</span>
         <span className="font-mono">
           Enter to evaluate · Esc to clear · Ctrl+V image in AI Studio
         </span>

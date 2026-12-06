@@ -48,7 +48,7 @@ export function PWAInstallButton() {
           <div className="w-full max-w-sm bg-[#0B111C] border border-slate-800 rounded-2xl p-5 shadow-2xl">
             <div className="flex items-center justify-between gap-3 pb-3 border-b border-slate-800/80">
               <h3 id="pwa-install-title" className="text-sm font-semibold text-slate-100">
-                {isIOS ? 'Install SkyCalc on iPhone / iPad' : 'Install SkyCalc on Mobile'}
+                {isIOS ? 'Install GroovyCore on iPhone / iPad' : 'Install GroovyCore on Mobile'}
               </h3>
               <button
                 type="button"
@@ -87,7 +87,7 @@ export function PWAInstallButton() {
                     3
                   </span>
                   <span>
-                    Tap <strong>Add</strong> to launch SkyCalc full-screen from your home screen.
+                    Tap <strong>Add</strong> to launch GroovyCore full-screen from your home screen.
                   </span>
                 </li>
               </ol>
@@ -114,7 +114,7 @@ export function PWAInstallButton() {
                     3
                   </span>
                   <span>
-                    Confirm to use SkyCalc offline like a native app.
+                    Confirm to use GroovyCore offline like a native app.
                   </span>
                 </li>
               </ol>

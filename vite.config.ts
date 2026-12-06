@@ -23,8 +23,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: './',
-          name: 'SkyCalc',
-          short_name: 'SkyCalc',
+          name: 'GroovyCore',
+          short_name: 'GroovyCore',
           description:
             'An advanced dark-mode scientific, graphing, programmer, matrix, and AI-powered mathematical workbench with a sky blue theme.',
           theme_color: '#080D14',

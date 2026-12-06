@@ -103,7 +103,7 @@ const solveResponseSchema = {
     },
     calculatorExpression: {
       type: Type.STRING,
-      description: 'Valid deterministic SkyCalc expression using sin, cos, tan, asin, acos, atan, sinh, cosh, tanh, sqrt, cbrt, ln, log10, log2, exp, abs, pi, e, ^, *, /, +, -, and parentheses if evaluable to a number. Empty string if purely symbolic.',
+      description: 'Valid deterministic GroovyCore expression using sin, cos, tan, asin, acos, atan, sinh, cosh, tanh, sqrt, cbrt, ln, log10, log2, exp, abs, pi, e, ^, *, /, +, -, and parentheses if evaluable to a number. Empty string if purely symbolic.',
     },
     numericValue: {
       type: Type.STRING,
@@ -329,11 +329,11 @@ async function startServer() {
   }
 
   app.listen(port, '0.0.0.0', () => {
-    console.log(`SkyCalc server listening on http://0.0.0.0:${port}`);
+    console.log(`GroovyCore server listening on http://0.0.0.0:${port}`);
   });
 }
 
 startServer().catch((err) => {
-  console.error('Failed to start SkyCalc server:', err);
+  console.error('Failed to start GroovyCore server:', err);
   process.exit(1);
 });

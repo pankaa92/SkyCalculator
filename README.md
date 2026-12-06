@@ -1,4 +1,4 @@
-# SkyCalc
+# GroovyCore
 
 An advanced dark-mode scientific, graphing, programmer, unit converter, matrix/statistics, and AI-powered mathematical workbench with mobile PWA installation support.
 
@@ -19,7 +19,7 @@ The production build is generated in `dist/` with PWA service worker (`sw.js`), 
 
 ## Deploying to Cloudflare
 
-SkyCalc supports both **Cloudflare Workers (with Static Assets)** and **Cloudflare Pages** (with Pages Functions under `/functions/api/*`) for full frontend + Equation AI hosting.
+GroovyCore supports both **Cloudflare Workers (with Static Assets)** and **Cloudflare Pages** (with Pages Functions under `/functions/api/*`) for full frontend + Equation AI hosting.
 
 ### Option A: Cloudflare Workers (Recommended — `wrangler.jsonc`)
 
@@ -30,7 +30,7 @@ SkyCalc supports both **Cloudflare Workers (with Static Assets)** and **Cloudfla
    ```bash
    npx wrangler secret put GEMINI_API_KEY
    ```
-   Or in the Cloudflare Dashboard under **Workers & Pages → skycalc → Settings → Variables and Secrets**.
+   Or in the Cloudflare Dashboard under **Workers & Pages → groovycore → Settings → Variables and Secrets**.
 
 ### Option B: Cloudflare Pages
 
